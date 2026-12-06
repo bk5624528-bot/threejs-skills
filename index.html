@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#b9e2db" />
+  <title>Little World — A little place to get lost</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="world-app">
+    <div id="scene" aria-label="A 3D little island with a tall tree, surrounded by ocean"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Little World home"><span class="brand-icon">✳</span><span>LITTLE<br>WORLD</span></a>
+      <div class="top-right"><span class="status-dot"></span> A MOMENT OF CALM <span class="divider"></span> VOL. 01</div>
+    </header>
+    <section class="intro">
+      <div class="eyebrow"><span></span> A LITTLE CINEMATIC ESCAPE</div>
+      <h1>A little place<br>to <em>get lost.</em></h1>
+      <p>Take a breath and watch a little world<br class="desktop-break"> come to life, just for you.</p>
+      <div class="intro-line"><span>01</span><i></i><span>THE ISLAND</span></div>
+    </section>
+    <aside class="world-note"><span class="note-star">✳</span><div><strong>A world of your own</strong><p>Big tree. Tiny island.<br>Endless possibilities.</p></div></aside>
+    <div class="scene-label"><span class="label-line"></span> THE GREAT TREE <span class="label-dot">✳</span></div>
+    <div class="bottom-bar">
+      <div class="instructions"><span class="mouse-icon"><i></i></span><div><strong>YOUR LITTLE WORLD IN MOTION</strong><span>Drag to look around · Scroll to zoom</span></div></div>
+      <div class="bottom-right"><button class="video-button" id="play-pause" aria-label="Pause animation">❚❚ <span>PAUSE</span></button><button class="video-button record-button" id="record" title="Save a 15-second video">● <span>SAVE VIDEO</span></button><button id="reset" title="Reset view" aria-label="Reset view"><span>↺</span></button><span class="sound-label">RESET VIEW</span><div class="coordinates">SOMEWHERE<br><strong>IN THE BLUE</strong></div></div>
+    </div>
+    <div id="record-status" class="record-status" role="status" aria-live="polite"></div>
+    <div class="loading" id="loading"><span>✳</span> GROWING YOUR LITTLE WORLD</div>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
